@@ -6,12 +6,12 @@ repositories {
 }
 
 configurations {
-    compile.exclude module: 'support-v4'
+    //compile.exclude module: 'support-v4'
 }
 
 configurations.all {
-    exclude 'com.google.firebase:firebase-core'
-    exclude 'androidx.recyclerview:recyclerview'
+    //exclude 'com.google.firebase:firebase-core'
+    //exclude 'androidx.recyclerview:recyclerview'
 }
 
 dependencies {
